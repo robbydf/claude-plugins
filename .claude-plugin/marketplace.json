@@ -4,7 +4,7 @@
     "name": "robbydf"
   },
   "metadata": {
-    "description": "robbydf's Claude Code plugins: general-purpose skills, plus LightCraft and PhotoCraft photo workflows."
+    "description": "robbydf's Claude Code plugins: general-purpose skills, a prompt cache reminder, plus LightCraft and PhotoCraft photo workflows."
   },
   "plugins": [
     {
@@ -24,6 +24,12 @@
       "source": { "source": "github", "repo": "robbydf/photocraft-skills" },
       "description": "Drive PhotoCraft from Claude Code through its MCP bridge (Windows tested; macOS and Linux best effort).",
       "category": "media"
+    },
+    {
+      "name": "cache-expiry-note",
+      "source": { "source": "github", "repo": "robbydf/cache-expiry-note" },
+      "description": "Warns you before the prompt cache expires (Windows tested in part; macOS and Linux best effort).",
+      "category": "productivity"
     }
   ]
 }
