@@ -19,7 +19,7 @@ Install only the ones you want. To pick up new versions later: `/plugin marketpl
 
 | Plugin | Repo | What it does |
 | --- | --- | --- |
-| `robbydf` | [robbydf/skills](https://github.com/robbydf/skills) | Grilling interviews, design alternatives, throwaway prototypes, and review loops. |
+| `robbydf` | [robbydf/skills](https://github.com/robbydf/skills) | Grilling interviews, design alternatives, throwaway prototypes, review loops, subagent orchestration (`orchestrate-with-subagents`), and an end-to-end planning pipeline (`plan-work`). |
 | `lightcraft` | [robbydf/lightcraft-skills](https://github.com/robbydf/lightcraft-skills) | Cull, edit and export photos in LightCraft. |
 | `photocraft` | [robbydf/photocraft-skills](https://github.com/robbydf/photocraft-skills) | Drive PhotoCraft and remove bystanders from photos. |
 | `cache-expiry-note` | [robbydf/cache-expiry-note](https://github.com/robbydf/cache-expiry-note) | Warns you before the prompt cache expires. |
