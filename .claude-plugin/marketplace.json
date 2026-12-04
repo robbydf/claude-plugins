@@ -4,7 +4,7 @@
     "name": "robbydf"
   },
   "metadata": {
-    "description": "robbydf's Claude Code plugins: general-purpose skills, a prompt cache reminder, plus LightCraft and PhotoCraft photo workflows."
+    "description": "robbydf's Claude Code plugins: general-purpose skills, a prompt cache reminder, phone alerts when Claude needs you, plus LightCraft and PhotoCraft photo workflows."
   },
   "plugins": [
     {
@@ -29,6 +29,12 @@
       "name": "cache-expiry-note",
       "source": { "source": "github", "repo": "robbydf/cache-expiry-note" },
       "description": "Warns you before the prompt cache expires (Windows tested in part; macOS and Linux best effort).",
+      "category": "productivity"
+    },
+    {
+      "name": "hookbell",
+      "source": { "source": "github", "repo": "robbydf/claude-hookbell" },
+      "description": "Phone alerts via Slack and/or Telegram when Claude Code needs you (permission, question, plan approval, idle, done). Requires the hookbell binary on PATH.",
       "category": "productivity"
     }
   ]
